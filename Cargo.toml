@@ -1,4 +1,4 @@
-[workspace]
+#[workspace]
 members = [
     "tracing-forest",
     # "tracing-forest-macros"
